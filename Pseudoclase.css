@@ -1,0 +1,68 @@
+/*P Fijo y Pseudoclases*/
+*{margin: 0;
+ padding: 0;}
+
+ #contenedor{background: #C5C0C1;
+            width: 900px;
+            margin: auto;
+            height: auto;}
+
+
+#menu{background: #351415;
+      height: 65px;
+      position: fixed;
+      width: 900px;}
+
+#articulo1{background: #F17B7D;
+            height: 900px; }
+
+#articulo2{background:#7BF3F1;
+                  height: 900px; }
+      
+#articulo3{background: #ff0707;
+                  height: 950px; }
+      
+#articulo4{background: #E0D979;
+                  height: 950px; }
+
+
+.logo{width: 63px;
+      position: relative;
+      left: 830px;
+      top: -1px;}
+
+#menu a:link{color:aliceblue ;}
+#menu a:visited{color: #f4ec02b8;}
+#menu a:hover{background:#F50004;}
+
+#menu a{text-decoration: none;
+        padding: 22px;
+	    position: relative;
+	    left: 0px;
+	    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	    vertical-align: top;
+	    display: inline-block;
+        }
+
+#imgpie{ width: 75px;
+         position: relative;
+         left: 830px;
+         top:10px ;}
+
+footer{background:#0b0b0b;
+      height:70px;
+      position: fixed;
+      width: 900px;
+      bottom: 0px;}
+
+
+
+
+ 
+
+
+
+
+ 
+
+
